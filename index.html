@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вернётся ли бывшая?</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="tag">💔 ТВОЯ СУДЬБА</div>
+
+  <h1>ВЕРНЁТСЯ ЛИ<br>БЫВШАЯ?</h1>
+  <p class="subtitle">Крути колесо и узнай ответ</p>
+
+  <div class="wheel-wrap">
+    <div class="pointer"></div>
+
+    <div class="wheel" id="wheel">
+      <svg viewBox="0 0 300 300" class="wheel-svg">
+        <defs>
+          <path id="pinkArc"
+            d="M150 43 A107 107 0 0 0 150 257"/>
+          <path id="grayArc"
+            d="M150 257 A107 107 0 0 0 150 43"/>
+        </defs>
+
+        <!-- Розовая половина слева -->
+        <path d="M150 25 A125 125 0 0 0 150 275 Z"
+          fill="#D52D58"/>
+
+        <!-- Серая половина справа -->
+        <path d="M150 25 A125 125 0 0 1 150 275 Z"
+          fill="#383842"/>
+
+        <circle cx="150" cy="150" r="125"
+          fill="none" stroke="#F5DCE3" stroke-width="4"/>
+
+        <line x1="150" y1="25" x2="150" y2="275"
+          stroke="#F5DCE3" stroke-width="2"/>
+
+        <!-- Текст по дуге -->
+        <text class="arc-text">
+          <textPath href="#pinkArc"
+            startOffset="50%" text-anchor="middle">
+            ВЕРНЁТСЯ ❤️
+          </textPath>
+        </text>
+
+        <text class="arc-text">
+          <textPath href="#grayArc"
+            startOffset="50%" text-anchor="middle">
+            НЕ ВЕРНЁТСЯ 💀
+          </textPath>
+        </text>
+      </svg>
+    </div>
+
+    <div class="hub">💔</div>
+  </div>
+
+  <button id="spin">КРУТИТЬ КОЛЕСО</button>
+
+  <div class="result" id="result">
+    <strong>Ну что, готов?</strong>
+    <span>Узнай свою судьбу ❤️</span>
+  </div>
+
+  <button class="again" id="again" hidden>
+    КРУТИТЬ ЕЩЁ РАЗ
+  </button>
+
+  <p class="disclaimer">
+    Результат случайный. Не воспринимай всерьёз ❤️
+  </p>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
